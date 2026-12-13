@@ -1,1 +1,1 @@
-![Accpeted submission for majority element](image.png)
+![Accpeted submission for majority element](./image.png)
