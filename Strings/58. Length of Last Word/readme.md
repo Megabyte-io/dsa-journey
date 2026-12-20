@@ -1,0 +1,1 @@
+![Accepted solution for Problem 58](./image.png)
